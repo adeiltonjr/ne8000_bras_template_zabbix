@@ -7,7 +7,6 @@ Pacote reutilizável v1.0.0, atualizado em 07/12/2026. Templates, dashboard e co
 - `Template-BRAS-NE8000-Zabbix-8.0.json`: template **Huawei NE8000 BRAS - Operacao Unificada**, exportação nativa do Zabbix 8.0, com 33 itens principais e 12 regras de descoberta. Inclui itens/protótipos dependentes e triggers; não depende de outro template pai.
 - `Dashboard-BRAS-NE8000-IMPORTAR.json`: dashboard em formato clássico de importação, com 30 painéis (incluindo rodapé de autoria), seleção de datasource MySQL e variável `HostID`. Mantém os títulos, opções e estilos salvos na dashboard atual.
 - `scripts/`: coletor de VLANs, configuração de exemplo, serviço/timer systemd e instalador. A lógica de contagem/alarme é a instalada; o acesso SQL/SNMP foi separado em configuração para não fixar IP e IDs de outra instalação.
-- `SHA256SUMS.txt`: integridade dos arquivos do pacote.
 
 Não contém senhas, comunidades SNMP, tokens, banco de dados, histórico de clientes ou o estado dos alarmes da produção.
 
