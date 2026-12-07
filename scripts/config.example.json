@@ -1,0 +1,7 @@
+{
+  "host_id": 0,
+  "snmp_address": "IP_DE_GERENCIA_DO_BRAS",
+  "database": "zabbix",
+  "mysql_defaults_file": "/etc/ne8k-vlan-monitor/mysql.cnf",
+  "community_file": "/etc/ne8k-vlan-monitor/community"
+}

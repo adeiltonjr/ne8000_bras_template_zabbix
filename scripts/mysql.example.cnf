@@ -1,0 +1,5 @@
+[client]
+user=USUARIO_SOMENTE_LEITURA
+password=SENHA_DESTE_USUARIO
+host=127.0.0.1
+port=3306
